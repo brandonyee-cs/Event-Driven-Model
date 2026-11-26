@@ -4,7 +4,7 @@ Code is associated with:
 
 #### Brandon Yee
 
-Working Paper: https://bdyee.com/event-driven-model
+Working Paper: https://bdyee.com/event-driven-model/
 
 [International Congress of Basic Sciences Research Excellence Award](https://mp.weixin.qq.com/s/5SZbZx87bvD7_pd4_l_i8)
 
